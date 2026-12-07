@@ -4,9 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=1440">
 <title>Proposal 2 – Poster</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-@font-face { font-family: 'SchmalfetteCP'; src: url('fonts/SchmalfetteCP.ttf') format('truetype'); }
 :root {
   --cream: hsl(35, 59%, 94%);
   --navy: hsl(236, 61%, 9%);
@@ -23,10 +21,10 @@
 body { width: 1440px; background: var(--cream); color: var(--navy); font-family: 'Poppins', sans-serif; font-size: 17px; line-height: 1.6; }
 img { display: block; }
 a { color: inherit; text-decoration: none; }
-.d { font-family: 'SchmalfetteCP', 'Bebas Neue', sans-serif; font-weight: 400; line-height: 0.88; text-transform: uppercase; }
+.d { font-family: 'Anton', sans-serif; font-weight: 400; line-height: 0.96; text-transform: uppercase; }
 .b { font-family: 'Bebas Neue', sans-serif; line-height: 1; }
 .btn { display: inline-flex; align-items: center; gap: 16px; height: 56px; padding: 0 24px; border-radius: 999px; background: var(--navy); color: var(--cream); }
-.btn span { font-family: 'SchmalfetteCP', 'Bebas Neue', sans-serif; font-size: 28px; line-height: 1; text-transform: uppercase; padding-top: 3px; }
+.btn span { font-family: 'Anton', sans-serif; font-size: 20px; letter-spacing: 0.02em; line-height: 1; text-transform: uppercase; padding-top: 3px; }
 .btn img { height: 18px; }
 .tag { display: inline-block; padding: 6px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; }
 
@@ -39,7 +37,7 @@ a { color: inherit; text-decoration: none; }
 /* hero */
 .hero { display: grid; grid-template-columns: 800px 640px; height: 820px; border-bottom: 2px solid var(--navy); }
 .hero .left { background: var(--orange); color: var(--cream); padding: 72px 56px; display: flex; flex-direction: column; justify-content: space-between; border-right: 2px solid var(--navy); }
-.hero h1 { font-size: 196px; }
+.hero h1 { font-size: 132px; line-height: 1; }
 .hero h1 em { font-style: normal; color: var(--yellow); }
 .hero .sub { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
 .hero .sub p { max-width: 380px; font-size: 18px; }
@@ -48,23 +46,23 @@ a { color: inherit; text-decoration: none; }
 .arch { width: 460px; height: 640px; border-radius: 230px 230px 0 0; overflow: hidden; border: 2px solid var(--navy); border-bottom: none; }
 .arch img { width: 100%; height: 100%; object-fit: cover; }
 .sticker { position: absolute; top: 64px; right: 52px; width: 190px; height: 190px; border-radius: 50%; background: var(--blue); border: 2px solid var(--navy); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; transform: rotate(12deg); }
-.sticker .d { font-size: 46px; }
+.sticker .d { font-size: 34px; }
 .sticker small { font-size: 13px; font-weight: 600; margin-top: 6px; }
 
 /* ticker */
 .ticker { background: var(--navy); color: var(--cream); height: 104px; display: flex; align-items: center; gap: 40px; padding: 0 56px; white-space: nowrap; overflow: hidden; }
-.ticker .d { font-size: 52px; padding-top: 6px; }
+.ticker .d { font-size: 40px; }
 .ticker img { height: 44px; }
 
 /* legacy numbers */
 .legacy { padding: 128px 56px; }
 .legacy .head { display: flex; justify-content: space-between; align-items: flex-end; }
-.legacy h2 { font-size: 120px; }
+.legacy h2 { font-size: 96px; }
 .legacy .head p { max-width: 420px; font-size: 18px; }
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 80px; border-top: 2px solid var(--navy); }
 .stat { padding: 40px 32px 0 0; }
 .stat + .stat { border-left: 2px solid var(--navy); padding-left: 32px; }
-.stat .d { font-size: 150px; -webkit-text-stroke: 2.5px var(--navy); }
+.stat .d { font-size: 120px; -webkit-text-stroke: 2.5px var(--navy); }
 .stat p { margin-top: 16px; font-size: 17px; max-width: 240px; }
 
 /* wines */
@@ -72,24 +70,24 @@ a { color: inherit; text-decoration: none; }
 .wine { padding: 56px 44px 48px; display: flex; flex-direction: column; min-height: 900px; }
 .wine + .wine { border-left: 2px solid var(--navy); }
 .wine .top { display: flex; justify-content: space-between; align-items: flex-start; }
-.wine .d { font-size: 104px; }
+.wine .d { font-size: 80px; }
 .wine .year { font-size: 30px; padding-top: 8px; }
 .wine .stage { position: relative; flex: 1; display: flex; align-items: center; justify-content: center; margin: 32px 0; }
 .wine .disc { position: absolute; width: 300px; height: 300px; border-radius: 50%; }
 .wine .stage img { position: relative; height: 380px; }
 .wine .grapes { font-size: 16px; }
 .wine .bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 24px; padding-top: 24px; border-top: 2px solid var(--navy); }
-.wine .price { font-family: 'SchmalfetteCP', 'Bebas Neue', sans-serif; font-size: 48px; line-height: 1; }
+.wine .price { font-family: 'Anton', sans-serif; font-size: 40px; line-height: 1; }
 
 /* pairings */
 .pair { background: var(--blue-light); padding: 128px 56px; }
 .pair .head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 56px; }
-.pair h2 { font-size: 120px; }
+.pair h2 { font-size: 96px; }
 .pair .head p { max-width: 400px; font-size: 18px; }
 .prow { display: grid; grid-template-columns: 120px 1fr auto 340px; align-items: center; gap: 32px; padding: 28px 0; border-top: 2px solid var(--navy); }
 .prow:last-child { border-bottom: 2px solid var(--navy); }
-.prow .num { font-size: 72px; color: var(--blue); -webkit-text-stroke: 2px var(--navy); }
-.prow .dish { font-size: 84px; }
+.prow .num { font-size: 60px; color: var(--blue); -webkit-text-stroke: 2px var(--navy); }
+.prow .dish { font-size: 64px; }
 .prow .tag { background: var(--navy); color: var(--cream); font-size: 16px; padding: 10px 20px; }
 .prow img { width: 340px; height: 196px; object-fit: contain; }
 
@@ -98,30 +96,30 @@ a { color: inherit; text-decoration: none; }
 .story .photo { height: 860px; object-fit: cover; width: 720px; border-right: 2px solid var(--navy); }
 .story .text { background: var(--green); color: var(--cream); padding: 88px 72px; display: flex; flex-direction: column; justify-content: space-between; }
 .story .tag { background: var(--cream); color: var(--green); }
-.story blockquote { font-size: 104px; margin-top: 40px; }
+.story blockquote { font-size: 76px; margin-top: 40px; line-height: 1.02; }
 .story .foot { display: flex; gap: 32px; align-items: flex-end; }
 .story .foot p { font-size: 17px; }
 .story .round { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 2px solid var(--cream); flex: none; }
 
 /* points of sale */
 .pos { background: var(--navy); color: var(--cream); padding: 128px 56px; }
-.pos h2 { font-size: 120px; margin-bottom: 56px; }
+.pos h2 { font-size: 96px; margin-bottom: 56px; }
 .srow { display: grid; grid-template-columns: 200px 1fr 300px auto; align-items: center; gap: 40px; padding: 24px 0; border-top: 2px solid hsla(35, 59%, 94%, 0.25); }
 .srow > img { width: 200px; height: 130px; object-fit: cover; border-radius: 12px; }
-.srow .d { font-size: 72px; }
+.srow .d { font-size: 56px; }
 .srow .country { font-size: 18px; }
 .srow .btn { background: var(--orange); }
 .online { margin-top: 24px; background: var(--yellow); color: var(--navy); border-radius: 20px; padding: 32px 40px; display: flex; justify-content: space-between; align-items: center; }
-.online .d { font-size: 64px; }
+.online .d { font-size: 48px; }
 
 /* footer */
 footer { background: var(--orange); color: var(--cream); padding: 96px 56px 48px; }
 .fgrid { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 48px; }
-.fgrid h4 { font-size: 32px; margin-bottom: 16px; }
+.fgrid h4 { font-size: 26px; margin-bottom: 16px; }
 .fgrid ul { list-style: none; line-height: 2; }
 .icons { display: flex; gap: 12px; background: var(--cream); padding: 12px; border-radius: 999px; align-self: start; }
 .icons img { width: 64px; height: 64px; }
-.word { font-size: 388px; margin-top: 80px; white-space: nowrap; letter-spacing: -0.01em; }
+.word { font-size: 264px; margin-top: 80px; white-space: nowrap; letter-spacing: -0.01em; }
 .legal { display: flex; justify-content: space-between; font-size: 14px; border-top: 2px solid hsla(35, 59%, 94%, 0.4); padding-top: 24px; margin-top: 32px; }
 </style>
 </head>
