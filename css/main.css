@@ -121,7 +121,7 @@ b {
     background-color: hsl(12, 83%, 54%);
     color:hsl(35, 59%, 94%);
     width: fit-content;
-    padding: 10px 16px 8px 16px;
+    padding: 13px 16px 10px 16px;
 
 }
 
@@ -1114,15 +1114,6 @@ h2 {
     100% { transform: rotate(0) scale(1.05); }
 }
 
-/* 2. bouncy arrows */
-.button img {
-    transition: transform 0.4s cubic-bezier(0.34, 1.8, 0.64, 1);
-}
-.button:hover img,
-.button:focus-visible img {
-    transform: translateX(8px);
-}
-
 /* 3. recipe cards tilt like a peeling sticker */
 .single-recipe {
     transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -1141,4 +1132,46 @@ h2 {
         transition: none !important;
     }
     .reveal { opacity: 1; transform: none; }
+}
+
+/* buttons: text and arrow optically centred */
+.button p {
+    position: relative;
+}
+.button p::after {
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+}
+.button img {
+    position: relative;
+    top: -2px;
+}
+
+/* footer on desktop: logo exactly as tall as the icon column */
+@media (min-width: 851px) {
+    .footer-right {
+        height: auto;
+        align-items: flex-start;
+    }
+    .socials {
+        height: auto;
+        gap: 20px;
+    }
+    .socials img {
+        width: 84px;
+        height: 84px;
+    }
+    .logo-img img {
+        display: block;
+        height: 396px; /* 4 icons x 84px + 3 gaps x 20px */
+        width: auto;
+    }
+}
+
+/* footer on small phones: same side spacing as the sections above */
+@media (max-width: 450px) {
+    footer {
+        margin: 30px 20px;
+    }
 }
