@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1440">
+<title>Proposal 2 – Poster</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: 'SchmalfetteCP'; src: url('fonts/SchmalfetteCP.ttf') format('truetype'); }
+:root {
+  --cream: hsl(35, 59%, 94%);
+  --navy: hsl(236, 61%, 9%);
+  --orange: hsl(12, 83%, 54%);
+  --orange-light: hsl(12, 90%, 84%);
+  --yellow: hsl(41, 93%, 59%);
+  --yellow-light: hsl(41, 100%, 76%);
+  --green: hsl(70, 59%, 42%);
+  --green-light: hsl(70, 48%, 72%);
+  --blue: hsl(205, 100%, 73%);
+  --blue-light: hsl(205, 100%, 88%);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1440px; background: var(--cream); color: var(--navy); font-family: 'Poppins', sans-serif; font-size: 17px; line-height: 1.6; }
+img { display: block; }
+a { color: inherit; text-decoration: none; }
+.d { font-family: 'SchmalfetteCP', 'Bebas Neue', sans-serif; font-weight: 400; line-height: 0.88; text-transform: uppercase; }
+.b { font-family: 'Bebas Neue', sans-serif; line-height: 1; }
+.btn { display: inline-flex; align-items: center; gap: 16px; height: 56px; padding: 0 24px; border-radius: 999px; background: var(--navy); color: var(--cream); }
+.btn span { font-family: 'SchmalfetteCP', 'Bebas Neue', sans-serif; font-size: 28px; line-height: 1; text-transform: uppercase; padding-top: 3px; }
+.btn img { height: 18px; }
+.tag { display: inline-block; padding: 6px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; }
+
+/* nav */
+.nav { height: 96px; display: flex; align-items: center; justify-content: space-between; padding: 0 56px; border-bottom: 2px solid var(--navy); }
+.nav .logo { height: 56px; }
+.nav ul { display: flex; gap: 44px; list-style: none; font-weight: 500; font-size: 16px; }
+.nav .btn { background: var(--orange); height: 48px; }
+
+/* hero */
+.hero { display: grid; grid-template-columns: 800px 640px; height: 820px; border-bottom: 2px solid var(--navy); }
+.hero .left { background: var(--orange); color: var(--cream); padding: 72px 56px; display: flex; flex-direction: column; justify-content: space-between; border-right: 2px solid var(--navy); }
+.hero h1 { font-size: 196px; }
+.hero h1 em { font-style: normal; color: var(--yellow); }
+.hero .sub { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
+.hero .sub p { max-width: 380px; font-size: 18px; }
+.hero .sub .btn { background: var(--cream); color: var(--orange); }
+.hero .right { background: var(--yellow); position: relative; display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+.arch { width: 460px; height: 640px; border-radius: 230px 230px 0 0; overflow: hidden; border: 2px solid var(--navy); border-bottom: none; }
+.arch img { width: 100%; height: 100%; object-fit: cover; }
+.sticker { position: absolute; top: 64px; right: 52px; width: 190px; height: 190px; border-radius: 50%; background: var(--blue); border: 2px solid var(--navy); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; transform: rotate(12deg); }
+.sticker .d { font-size: 46px; }
+.sticker small { font-size: 13px; font-weight: 600; margin-top: 6px; }
+
+/* ticker */
+.ticker { background: var(--navy); color: var(--cream); height: 104px; display: flex; align-items: center; gap: 40px; padding: 0 56px; white-space: nowrap; overflow: hidden; }
+.ticker .d { font-size: 52px; padding-top: 6px; }
+.ticker img { height: 44px; }
+
+/* legacy numbers */
+.legacy { padding: 128px 56px; }
+.legacy .head { display: flex; justify-content: space-between; align-items: flex-end; }
+.legacy h2 { font-size: 120px; }
+.legacy .head p { max-width: 420px; font-size: 18px; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 80px; border-top: 2px solid var(--navy); }
+.stat { padding: 40px 32px 0 0; }
+.stat + .stat { border-left: 2px solid var(--navy); padding-left: 32px; }
+.stat .d { font-size: 150px; -webkit-text-stroke: 2.5px var(--navy); }
+.stat p { margin-top: 16px; font-size: 17px; max-width: 240px; }
+
+/* wines */
+.wines { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 2px solid var(--navy); border-bottom: 2px solid var(--navy); }
+.wine { padding: 56px 44px 48px; display: flex; flex-direction: column; min-height: 900px; }
+.wine + .wine { border-left: 2px solid var(--navy); }
+.wine .top { display: flex; justify-content: space-between; align-items: flex-start; }
+.wine .d { font-size: 104px; }
+.wine .year { font-size: 30px; padding-top: 8px; }
+.wine .stage { position: relative; flex: 1; display: flex; align-items: center; justify-content: center; margin: 32px 0; }
+.wine .disc { position: absolute; width: 300px; height: 300px; border-radius: 50%; }
+.wine .stage img { position: relative; height: 380px; }
+.wine .grapes { font-size: 16px; }
+.wine .bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 24px; padding-top: 24px; border-top: 2px solid var(--navy); }
+.wine .price { font-family: 'SchmalfetteCP', 'Bebas Neue', sans-serif; font-size: 48px; line-height: 1; }
+
+/* pairings */
+.pair { background: var(--blue-light); padding: 128px 56px; }
+.pair .head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 56px; }
+.pair h2 { font-size: 120px; }
+.pair .head p { max-width: 400px; font-size: 18px; }
+.prow { display: grid; grid-template-columns: 120px 1fr auto 340px; align-items: center; gap: 32px; padding: 28px 0; border-top: 2px solid var(--navy); }
+.prow:last-child { border-bottom: 2px solid var(--navy); }
+.prow .num { font-size: 72px; color: var(--blue); -webkit-text-stroke: 2px var(--navy); }
+.prow .dish { font-size: 84px; }
+.prow .tag { background: var(--navy); color: var(--cream); font-size: 16px; padding: 10px 20px; }
+.prow img { width: 340px; height: 196px; object-fit: contain; }
+
+/* story */
+.story { display: grid; grid-template-columns: 720px 720px; border-top: 2px solid var(--navy); border-bottom: 2px solid var(--navy); }
+.story .photo { height: 860px; object-fit: cover; width: 720px; border-right: 2px solid var(--navy); }
+.story .text { background: var(--green); color: var(--cream); padding: 88px 72px; display: flex; flex-direction: column; justify-content: space-between; }
+.story .tag { background: var(--cream); color: var(--green); }
+.story blockquote { font-size: 104px; margin-top: 40px; }
+.story .foot { display: flex; gap: 32px; align-items: flex-end; }
+.story .foot p { font-size: 17px; }
+.story .round { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 2px solid var(--cream); flex: none; }
+
+/* points of sale */
+.pos { background: var(--navy); color: var(--cream); padding: 128px 56px; }
+.pos h2 { font-size: 120px; margin-bottom: 56px; }
+.srow { display: grid; grid-template-columns: 200px 1fr 300px auto; align-items: center; gap: 40px; padding: 24px 0; border-top: 2px solid hsla(35, 59%, 94%, 0.25); }
+.srow > img { width: 200px; height: 130px; object-fit: cover; border-radius: 12px; }
+.srow .d { font-size: 72px; }
+.srow .country { font-size: 18px; }
+.srow .btn { background: var(--orange); }
+.online { margin-top: 24px; background: var(--yellow); color: var(--navy); border-radius: 20px; padding: 32px 40px; display: flex; justify-content: space-between; align-items: center; }
+.online .d { font-size: 64px; }
+
+/* footer */
+footer { background: var(--orange); color: var(--cream); padding: 96px 56px 48px; }
+.fgrid { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 48px; }
+.fgrid h4 { font-size: 32px; margin-bottom: 16px; }
+.fgrid ul { list-style: none; line-height: 2; }
+.icons { display: flex; gap: 12px; background: var(--cream); padding: 12px; border-radius: 999px; align-self: start; }
+.icons img { width: 64px; height: 64px; }
+.word { font-size: 388px; margin-top: 80px; white-space: nowrap; letter-spacing: -0.01em; }
+.legal { display: flex; justify-content: space-between; font-size: 14px; border-top: 2px solid hsla(35, 59%, 94%, 0.4); padding-top: 24px; margin-top: 32px; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <img class="logo" src="images/logo-main.png" alt="Botega Cueva">
+  <ul><li>Our wines</li><li>Pairings</li><li>Our story</li><li>Where to buy</li></ul>
+  <a class="btn" href="#"><span>Shop</span><img src="images/arrow-light.png" alt=""></a>
+</nav>
+
+<header class="hero">
+  <div class="left">
+    <h1 class="d">Natural<br>wines from<br><em>Austria</em></h1>
+    <div class="sub">
+      <p>Spontaneously fermented, unfiltered and made without additives, by a family that has been making wine for over 500 years.</p>
+      <a class="btn" href="#"><span>Shop now</span><img src="images/arrow-red.png" alt=""></a>
+    </div>
+  </div>
+  <div class="right">
+    <div class="sticker"><span class="d">No<br>sulfites</span><small>No additives</small></div>
+    <div class="arch"><img src="images/image_info.webp" alt=""></div>
+  </div>
+</header>
+
+<div class="ticker">
+  <span class="d">100% natural</span><img src="images/bottle-yellow.png" alt="">
+  <span class="d">No additives or sulfites</span><img src="images/bottle-green.png" alt="">
+  <span class="d">Crafted in clay amphorae</span><img src="images/bottle-blue.png" alt="">
+  <span class="d">Burgenland, Austria</span><img src="images/bottle-red.png" alt="">
+</div>
+
+<section class="legacy">
+  <div class="head">
+    <h2 class="d">The Botega Cueva<br>legacy</h2>
+    <p>Native Austrian grapes like Blaufränkisch and Weissburgunder, spontaneous fermentation and no filtration. Biodynamic, and 100% natural.</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="d" style="color: var(--orange)">500+</div><p>years of winemaking in the family</p></div>
+    <div class="stat"><div class="d" style="color: var(--green)">2011</div><p>Maria &amp; Alex take over the family vineyards</p></div>
+    <div class="stat"><div class="d" style="color: var(--blue)">0</div><p>additives, sulfites or filtration</p></div>
+    <div class="stat"><div class="d" style="color: var(--yellow)">100%</div><p>natural and biodynamic</p></div>
+  </div>
+</section>
+
+<section class="wines">
+  <div class="wine" style="background: var(--yellow-light)">
+    <div class="top"><div class="d">Homok</div><div class="b year">2023</div></div>
+    <div class="stage"><div class="disc" style="background: var(--yellow)"></div><img src="images/img_blanco.webp" alt=""></div>
+    <p class="grapes">Grüner Veltliner, Weissburgunder and Sauvignon Blanc from sandy soil</p>
+    <div class="bottom"><div class="price">€16,50</div><a class="btn" href="#"><span>Get it</span><img src="images/arrow-light.png" alt=""></a></div>
+  </div>
+  <div class="wine" style="background: var(--orange-light)">
+    <div class="top"><div class="d">Pretty<br>Nuts</div><div class="b year">2023</div></div>
+    <div class="stage"><div class="disc" style="background: var(--orange)"></div><img src="images/img_rosa.webp" alt=""></div>
+    <p class="grapes">A sparkling rosé pet-nat of Blaufränkisch and Syrah</p>
+    <div class="bottom"><div class="price">€16,50</div><a class="btn" href="#"><span>Get it</span><img src="images/arrow-light.png" alt=""></a></div>
+  </div>
+  <div class="wine" style="background: var(--green-light)">
+    <div class="top"><div class="d">Rēt</div><div class="b year">2022</div></div>
+    <div class="stage"><div class="disc" style="background: var(--green)"></div><img src="images/img_tinto.webp" alt=""></div>
+    <p class="grapes">A light, juicy red of Rotburger and St. Laurent</p>
+    <div class="bottom"><div class="price">€20,50</div><a class="btn" href="#"><span>Get it</span><img src="images/arrow-light.png" alt=""></a></div>
+  </div>
+</section>
+
+<section class="pair">
+  <div class="head">
+    <h2 class="d">Pair it<br>with</h2>
+    <p>Botega Cueva wines pair beautifully with both refined dishes and hearty classics. Three favourites to start with.</p>
+  </div>
+  <div class="prow"><div class="d num">01</div><div class="d dish">Wild mushroom risotto</div><span class="tag">+ Rēt 2022</span><img src="images/risotto.webp" alt=""></div>
+  <div class="prow"><div class="d num">02</div><div class="d dish">Spiced lentil salad</div><span class="tag">+ Homok 2023</span><img src="images/salad.webp" alt=""></div>
+  <div class="prow"><div class="d num">03</div><div class="d dish">Grilled seafood</div><span class="tag">+ Pretty Nuts 2023</span><img src="images/seafood.webp" alt=""></div>
+</section>
+
+<section class="story">
+  <img class="photo" src="images/story-alex.webp" alt="">
+  <div class="text">
+    <div>
+      <span class="tag">Our story</span>
+      <blockquote class="d">“We want to share our passion for natural wine with you.”</blockquote>
+    </div>
+    <div class="foot">
+      <p>Our family has been making natural wine for more than 500 years. Alex’s father taught him everything he was taught by his father. In 2011 Maria &amp; Alex took over the vineyards, to keep making ensouled natural wine.</p>
+      <img class="round" src="images/story-wineyard.webp" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="pos">
+  <h2 class="d">Where to buy</h2>
+  <div class="srow"><img src="images/pos-naturalwines.webp" alt=""><div class="d">Natural Wine Co.</div><div class="country">United States</div><a class="btn" href="#"><span>Shop</span><img src="images/arrow-light.png" alt=""></a></div>
+  <div class="srow"><img src="images/pos-puregrapes.webp" alt=""><div class="d">Pure Grapes</div><div class="country">United Kingdom</div><a class="btn" href="#"><span>Shop</span><img src="images/arrow-light.png" alt=""></a></div>
+  <div class="srow"><img src="images/pos-terroirtradition.webp" alt=""><div class="d">Terroir &amp; Tradition</div><div class="country">France</div><a class="btn" href="#"><span>Shop</span><img src="images/arrow-light.png" alt=""></a></div>
+  <div class="online"><div><div class="d">Or shop online</div><div>botegacueva.com</div></div><a class="btn" href="#"><span>Visit the shop</span><img src="images/arrow-light.png" alt=""></a></div>
+</section>
+
+<footer>
+  <div class="fgrid">
+    <div><h4 class="d">Explore</h4><ul><li>Our wines</li><li>Pairings</li><li>Our story</li><li>Where to buy</li></ul></div>
+    <div><h4 class="d">Visit</h4><p>Weinbergstraße 22<br>7100 Neusiedl am See<br>Austria</p></div>
+    <div><h4 class="d">Contact</h4><p>Alexander &amp; Maria Koppitsch<br>+43 650 861 1322<br>alex-koppitsch.at</p></div>
+    <div class="icons"><img src="images/icon-insta.png" alt=""><img src="images/icon-facebook.png" alt=""><img src="images/icon-linkedin.png" alt=""><img src="images/icon-tiktok.png" alt=""></div>
+  </div>
+  <div class="d word">Botega Cueva</div>
+  <div class="legal"><span>© 2026 Botega Cueva</span><span>Natural wines from Burgenland, Austria</span></div>
+</footer>
+
+</body>
+</html>
