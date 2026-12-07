@@ -990,27 +990,6 @@ h2 {
     text-wrap: balance;
 }
 
-/* red banner on mobile: show each bottle with its text */
-@media (max-width: 800px) {
-    .red-banner {
-        display: grid;
-        grid-template-columns: auto 1fr;
-        gap: 14px 16px;
-        padding: 24px;
-        text-align: left;
-    }
-    .red-banner p {
-        display: block;
-    }
-    .red-banner img:last-child {
-        display: none;
-    }
-    .red-banner img {
-        height: 32px;
-        justify-self: center;
-    }
-}
-
 /* cards: buttons always line up at the bottom */
 .button-card {
     display: flex;
@@ -1056,4 +1035,111 @@ h2 {
         width: auto;
         object-fit: contain;
     }
+}
+
+
+/*----------------------------ANIMATIONS-----------------------------------*/
+
+/* 5. sliding banner: endless ticker */
+.red-banner {
+    display: block;
+    overflow: hidden;
+    padding: 24px 0;
+}
+.ticker-track {
+    display: flex;
+    width: max-content;
+    animation: ticker 35s linear infinite;
+}
+.red-banner:hover .ticker-track {
+    animation-play-state: paused;
+}
+.ticker-group {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding-right: 40px;
+}
+.ticker-group p {
+    display: block;
+    white-space: nowrap;
+    font-size: 1rem;
+}
+@media (max-width: 800px) {
+    .red-banner p { display: block; }
+    .ticker-track { animation-duration: 25s; }
+}
+@keyframes ticker {
+    to { transform: translateX(-50%); }
+}
+
+/* 6. floating bottles */
+.red-banner img,
+.point img {
+    animation: bob 3s ease-in-out infinite;
+}
+.red-banner img:nth-of-type(2n),
+.point:nth-child(2) img { animation-duration: 3.6s; animation-delay: -1s; }
+.red-banner img:nth-of-type(3n),
+.point:nth-child(3) img { animation-duration: 2.7s; animation-delay: -2s; }
+@keyframes bob {
+    0%, 100% { transform: translateY(0) rotate(0); }
+    50% { transform: translateY(-6px) rotate(4deg); }
+}
+
+/* 4. cards pop in on scroll */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px) scale(0.96);
+}
+.reveal.in {
+    opacity: 1;
+    transform: none;
+    transition: opacity 0.5s ease, transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.reveal.done {
+    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease;
+}
+
+/* 1. wiggly bottles */
+#buy-favourites .button-card:hover > img:first-child {
+    animation: wiggle 0.7s ease-in-out;
+}
+@keyframes wiggle {
+    0%   { transform: rotate(0) scale(1); }
+    20%  { transform: rotate(-7deg) scale(1.06); }
+    40%  { transform: rotate(6deg) scale(1.06); }
+    60%  { transform: rotate(-4deg) scale(1.05); }
+    80%  { transform: rotate(2deg) scale(1.05); }
+    100% { transform: rotate(0) scale(1.05); }
+}
+
+/* 2. bouncy arrows */
+.button img {
+    transition: transform 0.4s cubic-bezier(0.34, 1.8, 0.64, 1);
+}
+.button:hover img,
+.button:focus-visible img {
+    transform: translateX(8px);
+}
+
+/* 3. recipe cards tilt like a peeling sticker */
+.single-recipe {
+    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease;
+}
+.single-recipe:hover {
+    transform: rotate(-2deg) translateY(-6px);
+    box-shadow: 0 14px 24px hsla(236, 61%, 9%, 0.18);
+}
+.single-recipe:nth-child(2):hover {
+    transform: rotate(2deg) translateY(-6px);
+}
+
+/* respect "reduce motion" */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+    .reveal { opacity: 1; transform: none; }
 }
