@@ -1175,3 +1175,12 @@ h2 {
         margin: 30px 20px;
     }
 }
+
+/* cards on mobile: button under the name, so names don't get squeezed */
+@media (max-width: 650px) {
+    .button-card .wrap {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+}
