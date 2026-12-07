@@ -277,13 +277,13 @@ label[for="toggle-menu"] {
     text-align: center;
 }
 
-.header-text button {
+.header-text .button {
     width: fit-content;
     gap:10px;
 }
 
 .header-content {
-    background-image: url(../images/header-image.png);
+    background-image: url(../images/header-image.webp);
     margin:20px;
     padding:20px;
     border-radius: 20px;
@@ -685,7 +685,7 @@ label[for="toggle-menu"] {
     color:hsl(35, 59%, 94%);
 }
 
-#buy-favourites .shop-online-card button {
+#buy-favourites .shop-online-card .button {
     background-color: hsl(35, 59%, 94%);
     color:hsl(70, 59%, 42%);
 }
@@ -694,7 +694,7 @@ label[for="toggle-menu"] {
     object-fit: contain;
 }
 
-#buy-favourites .button-card button {
+#buy-favourites .button-card .button {
     background-color: hsl(70, 59%, 42%);
 }
 
@@ -900,12 +900,13 @@ a p:hover::after {
 
 /* hover met scale */
 
-button {
+.button {
     transition: transform 0.3s, box-shadow 0.3s;
     cursor:pointer;
 }
 
-button:hover {
+.button:hover,
+.button:focus-visible {
     transform: scale(1.05);
 }
 
